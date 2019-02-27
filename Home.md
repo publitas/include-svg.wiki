@@ -1,1 +1,1 @@
-Welcome to the include-svg wiki! BY: MOHAMMED ISRAIL
+Welcome to the include-svg wiki!
